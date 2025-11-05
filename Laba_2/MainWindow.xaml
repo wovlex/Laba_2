@@ -5,8 +5,32 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Laba_2"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="MainWindow" Height="300" Width="800">
     <Grid>
 
+
+        <StackPanel HorizontalAlignment="Left" Width="400"  >
+            <TextBox Width="79" Height=" 20" Margin="-100,10,150,0" SelectionChanged="TextBox_TextChanged" Text="Enemy name: "/>
+            <ListBox Width="100" Height="20" Margin="-50,-20,0,0"/>
+            <TextBox Width="92" Height=" 20" Margin="-90,20,150,0" TextChanged="TextBox_TextChanged" Text="Enemy hit point: "/>
+            <TextBox Width="100" Height="20" Margin="20,3,265,0"/>
+            <TextBox Width=" 100" Height=" 20" Margin="-30,20,200,0" TextChanged="TextBox_TextChanged" Text="Gold from enemy:"/>
+            <TextBox Width="100" Height="20" Margin="20,10,265,0"/>
+        </StackPanel>
+        <StackPanel HorizontalAlignment="Left" Margin="312,-10,0,10" Width="201">
+            <TextBox Width="122" Height="20" Text="Click to deal damage:" Margin="2,40,60,10"/>
+            <Image  x:Name="enemyImage" Height="100" Width="107" Margin="2,0,60,10" />
+            <Button Content="Repeat" Height="30" Width="50" Margin="2,0,120,0"/>
+            <Button Content="Next" Height="30" Width="50" Margin="-15,-30,0,70"/>
+        </StackPanel>
+        <StackPanel HorizontalAlignment="Left" Margin="513,0,0,0" Width="233">
+            <TextBox Width="74" Height="20" Text="Players gold:" Margin="-100,40,60,10"/>
+            <TextBox Width="30" Height="20" Text=" " Margin="-144,-10,60,10"/>
+            <TextBox Width="93" Height="20" Text="Players damage:" Margin="-80,10,60,10"/>
+            <TextBox Width="30" Height="20" Text=" " Margin="-144,-10,60,10"/>
+            <TextBox Width="35" Height="20" Text="Level:" Margin="100,-200,0,0"/>
+            <TextBox Width="35" Height="20" Text=" " Margin="180,-200,0,0"/>
+            <Button Content="Upgrade" Height="21" Width="60" Margin="120,-30,0,70"/>
+        </StackPanel>
     </Grid>
 </Window>
